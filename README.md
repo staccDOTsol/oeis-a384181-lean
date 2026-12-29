@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a384181-lean
 
 Standalone zero-import Lean `4.37.1` proof of the complete finite reduction theorem and exhaustive kernel-verified exclusion of all `42` primes `p <= 181` for [OEIS A384181](https://oeis.org/A384181) ([google-deepmind/formal-conjectures#12846](https://github.com/google-deepmind/formal-conjectures/pull/12846)):
